@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descendant Selector Practice</title>
+    <style>
+         .container ul{
+             color:blue;
+         }
+         .container a{
+             color:red;
+         }
+         .special h2{
+             color:green;
+         }
+         .special p{
+             color:darkblue;
+             font-size:16px;
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    </div>
+    
+
+    <section class="special">
+        <h2>About Us</h2>
+        <p>This is a paragraph inside a section.</p>
+        <p>Here’s another paragraph inside the same section.</p>
+    </section>
+</body>
+</html>
