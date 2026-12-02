@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Fixed Position Example</title>
+        <style>
+            body {
+                font-style: italic;
+                /* Push content down so it doesn't hide behind the 90px tall fixed header */
+                padding-top: 110px; 
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            
+            header {
+                background-color: aqua;
+                text-align: center;
+                padding: 20px;
+                line-height: 50px;
+                
+                /* 1. ACTIVATES FIXED POSITIONING */
+                position: fixed; 
+                
+                /* 2. STRETCHES IT ACROSSgit THE VERY TOP */
+                top: 0;
+                left: 0;
+                right: 0;
+            }
+
+            .fixed-button {
+                /* Pin the button to the bottom right corner */
+                position: fixed;
+                bottom:20px;
+                right:20px;
+                padding-bottom: 10px 20px;
+                background-color: black;
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <header><b>Fixed Position Example</b></header>
+        
+        
+        <div class="content">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet at in consequatur quas non animi tempora, libero tenetur qui nulla officia numquam beatae similique, quaerat, hic fugiat enim eum. Inventore!
+             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis architecto provident sunt distinctio cumque commodi sapiente libero sequi? Animi deserunt mollitia ab quibusdam exercitationem nostrum delectus fuga facere in quas.
+           The industrial revolution completely changed how people lived and worked across the globe. Before factories emerged, most people lived in rural areas and worked in agriculture or small, home-based workshops. When steam power and new machinery were introduced, workers migrated to rapidly growing cities to find jobs in large textile mills and manufacturing plants. This shift created massive urban centers but also led to overcrowded housing and poor sanitation. At the same time, the rise of mass production lowered the cost of everyday goods, making items like clothing and household tools affordable for the average family for the first time. However, the working conditions in these early factories were often dangerous, with long hours and no safety regulations, which eventually sparked the rise of labor unions and demands for workers' rights. Today, we still feel the impact of these changes as modern labor laws and urban planning directly evolved from the problems faced during this era.The Split VersionThe Shift to CitiesThe industrial revolution completely changed how people lived and worked across the globe. Before factories emerged, most people lived in rural areas and worked in agriculture or small, home-based workshops. When steam power and new machinery were introduced, workers migrated to rapidly growing cities to find jobs in large textile mills and manufacturing plants.Urban Challenges and BenefitsThis shift created massive urban centers but also led to overcrowded housing and poor sanitation. At the same time, the rise of mass production lowered the cost of everyday goods, making items like clothing and household tools affordable for the average family for the first time.Labor Reform and LegacyHowever, the working conditions in these early factories were often dangerous, with long hours and no safety regulations, which eventually sparked the rise of labor unions and demands for workers' rights. Today, we still feel the impact of these changes as modern labor laws and urban planning directly evolved from the problems faced during this era.
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam hic fuga exercitationem necessitatibus nesciunt corrupti doloremque, veniam aut, temporibus quaerat neque culpa illo, non id doloribus voluptates dolor obcaecati voluptatum?
+        </div>
+
+        <div>
+            <button class="fixed-button">FIXED BUTTON</button>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #f3f4f8;
+            font-family: Georgia, "Times New Roman", serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            position: relative;
+        }
+
+        /* Product Card */
+        .product-card {
+            width: 255px;
+            background: white;
+            border-radius: 12px 12px 0 0;
+            overflow: hidden;
+
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+            position: relative;
+        }
+
+        /* Product Image */
+        .product-image {
+            width: 100%;
+            height: 168px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Discount Ribbon */
+        .discount {
+            position: absolute;
+            top: 12px;
+            right: -42px;
+
+            width: 125px;
+            padding: 7px 0;
+
+            background: #e45b4d;
+            color: white;
+
+            text-align: center;
+            font-size: 12px;
+            font-weight: bold;
+
+            transform: rotate(45deg);
+        }
+
+        /* Card Content */
+        .content {
+            padding: 22px 17px 12px;
+        }
+
+        .content h2 {
+            font-size: 17px;
+            font-weight: normal;
+            margin-bottom: 17px;
+        }
+
+        .price {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        /* Button */
+        .cart-btn {
+            background: #f5f5f5;
+            border: 1px solid #888;
+
+            padding: 3px 7px;
+
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 14px;
+
+            cursor: pointer;
+        }
+
+        .cart-btn:hover {
+            background: #e8e8e8;
+        }
+
+        /* Left Arrow */
+        .arrow-left {
+            position: fixed;
+            left: 0;
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            width: 44px;
+            height: 62px;
+
+            background: #6d20d5;
+
+            border-radius: 0 12px 12px 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            font-size: 38px;
+            font-family: Arial, sans-serif;
+
+            cursor: pointer;
+        }
+
+        /* Right Arrow */
+        .arrow-right {
+            position: fixed;
+            right: 0;
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            width: 44px;
+            height: 62px;
+
+            background: #6d20d5;
+
+            border-radius: 12px 0 0 12px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+            font-size: 38px;
+            font-family: Arial, sans-serif;
+
+            cursor: pointer;
+        }
+
+        /* Bottom Purple Line */
+        .bottom-line {
+            position: fixed;
+            bottom: 0;
+            left: 20px;
+
+            width: 82%;
+            height: 5px;
+
+            background: #a020f0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Left Navigation -->
+    <div class="arrow-left">
+        ‹
+    </div>
+
+    <!-- Product Card -->
+    <div class="product-card">
+
+        <!-- Discount -->
+        <div class="discount">
+            20% OFF
+        </div>
+
+        <!-- Product Image -->
+        <img 
+            src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT_zT0cZWnSmQ1gv1GDczTa68uimzMnq19ZmfBCFaiTuBWEtueFefAQdurdqftk0wg_DwmQedamKEgfIQMu8VJRlH_gRr6KzEQIavXhZ3cGcJ0sH0fmKNRG"
+            alt="Amazing Product"
+            class="product-image"
+        >
+
+        <!-- Product Details -->
+        <div class="content">
+
+            <h2>Amazing Product</h2>
+
+            <div class="price">
+                $99.99
+            </div>
+
+            <p class="description">
+                Lorem ipsum dolor sit amet
+                consectetur adipisicing elit.
+                Perspiciatis suscipit nisi hic
+                labore eius tempore, facilis
+                adipisci.
+            </p>
+
+            <button class="cart-btn">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Right Navigation -->
+    <div class="arrow-right">
+        ›
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="bottom-line"></div>
+
+</body>
+</html>
